@@ -299,8 +299,8 @@ window.applyThemeColors = function () {
 
     #highlights h2 span[data-config="PROJECT_NAME"] {
       background: none !important;
-      -webkit-text-fill-color: ${accent} !important;
-      color: ${accent} !important;
+      -webkit-text-fill-color: #b48327 !important;
+      color: #b48327 !important;
     }
 
     #highlights polygon[stroke="#DFBA73"] {
