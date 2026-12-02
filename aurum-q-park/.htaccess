@@ -1,0 +1,36 @@
+# ===============================================================
+# APACHE .htaccess (Dummy / Ready-to-Use Template)
+# Project: Aurum Q Park
+# ===============================================================
+
+DirectoryIndex index.html
+
+# Disable directory listing
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS (uncomment on live Apache/cPanel server if needed)
+  # RewriteCond %{HTTPS} !=on
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Clean URLs & Slug Rewrites (matches _redirects)
+  RewriteRule ^new-launch/?$ index.html [L,QSA]
+  RewriteRule ^privacy-policy/?$ privacy-policy.html [L,QSA]
+  RewriteRule ^terms-and-conditions/?$ terms-and-conditions.html [L,QSA]
+  RewriteRule ^faqs/?$ faqs.html [L,QSA]
+  RewriteRule ^sitemap/?$ sitemap.html [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Cache images for 7 days
+  <FilesMatch "\.(webp|png|jpe?g|gif|svg|ico)$">
+    Header set Cache-Control "public, max-age=604800, stale-while-revalidate=86400"
+  </FilesMatch>
+
+  # Disable cache for HTML, CSS, JS, and fonts
+  <FilesMatch "\.(html|css|js|otf|ttf|woff2?)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+</IfModule>
