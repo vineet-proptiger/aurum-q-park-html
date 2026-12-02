@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aurumqpark.co.in/sitemap.xml
