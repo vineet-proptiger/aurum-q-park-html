@@ -846,5 +846,87 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.01em;
 }
 
+/* ═══════════════════════════════════════════════════════════════════
+   MOBILE READABILITY TYPOGRAPHY SCALE (< 640px)
+   Official standard scale: Main headings 24-36px, Card titles 16-20px,
+   Body/paragraphs 16px, Labels/captions >= 12.5px.
+   ═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 639px) {
+  /* Main Headings (24px – 36px) */
+  #home h1 {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+  }
+
+  #overview h2,
+  #highlights h2,
+  #gallery h2,
+  #pricing h2,
+  #amenities h2,
+  #location h2,
+  #masterplan h2,
+  #developer h2,
+  footer h2 {
+    font-size: 25px !important;
+    line-height: 1.25 !important;
+  }
+
+  /* Subheadings / Card Titles (16px – 20px) */
+  #overview .grid span.text-base,
+  #pricing h3,
+  #masterplan h4,
+  #developer h3 {
+    font-size: 18px !important;
+    line-height: 1.35 !important;
+  }
+
+  #highlights h4,
+  #amenities h3,
+  #location h5,
+  #home .text-\[13px\],
+  #home .text-\[13\.5px\] {
+    font-size: 16.5px !important;
+    line-height: 1.4 !important;
+  }
+
+  /* Body / Paragraph Text (16px) */
+  #overview p,
+  #highlights p,
+  #amenities p,
+  #developer p,
+  #masterplan p,
+  footer > div > p {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+  }
+
+  /* Secondary Copy & Labels (16px) */
+  #home .text-xs,
+  #home .text-\[11px\],
+  #home .text-\[11\.5px\],
+  #home .text-\[10\.5px\],
+  #overview .grid span.text-xs,
+  #pricing .text-xs,
+  #location .text-xs {
+    font-size: 16px !important;
+    line-height: 1.55 !important;
+  }
+
+  #location .text-\[10px\],
+  #location .text-\[11px\],
+  #pricing .text-\[10px\],
+  #pricing .text-\[10\.5px\],
+  #pricing .text-\[11px\] {
+    font-size: 12.5px !important;
+  }
+
+  #home button,
+  #pricing button,
+  #amenities button,
+  #developer button {
+    font-size: 15px !important;
+  }
+}
+
 
 
